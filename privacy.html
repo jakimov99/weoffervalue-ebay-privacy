@@ -1,7 +1,75 @@
-<!DOCTYPE html>
-<!-- saved from url=(0052)https://wov-ebay-oauth.jakimov99.workers.dev/privacy -->
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>WeOfferValue eBay Privacy Policy</title></head>
-  <body><main><h1>WeOfferValue Warehouse — eBay Privacy Policy</h1>
-  <p>Effective date: 2026-11-30</p><p>WeOfferValue Warehouse is operated by TurboTechFix LLC DBA WeOfferValue. Contact info@weoffervalue.com for privacy questions or deletion requests.</p><p>The Cloudflare-hosted OAuth service uses a temporary browser cookie and authorization state to verify the sign-in. It exchanges eBay's temporary authorization code for access and refresh tokens, which are encrypted before storage in Cloudflare D1. These credentials let the warehouse verify the connection and authorize read-only seller inventory access. This release does not import buyer information or change eBay listings or inventory.</p><p>You can disconnect through the warehouse integration or remove access in your eBay account settings.</p><p>When a disconnect succeeds, the service revokes the eBay tokens and removes them from the active database. If revocation cannot be confirmed, the service keeps the encrypted tokens so the disconnect can be retried. Cloudflare’s automatic database recovery history may contain earlier encrypted copies for up to 30 days, depending on the Workers plan.</p><p>To request deletion of data held by this integration, email info@weoffervalue.com. We may ask for enough information to verify the request before acting on it.</p></main></body></html>
+  <title>WeOfferValue Warehouse eBay Privacy Policy</title>
+</head>
+<body>
+  <main>
+    <h1>WeOfferValue Warehouse eBay Privacy Policy</h1>
+    <p><strong>Effective date</strong> November 30, 2026</p>
+
+    <p>
+      WeOfferValue Warehouse is operated by TurboTechFix LLC,
+      doing business as WeOfferValue.
+    </p>
+
+    <h2>Connecting your eBay account</h2>
+    <p>
+      The Cloudflare-hosted sign-in service uses a temporary browser cookie
+      and a sign-in identifier to verify that eBay’s response belongs to the
+      sign-in you started. The service exchanges eBay’s temporary authorization
+      code for access and refresh tokens. It encrypts the tokens before
+      storing them in Cloudflare D1.
+    </p>
+
+    <h2>Listing and sales information</h2>
+    <p>
+      With your permission, the warehouse uses read-only eBay access to check
+      the connection, display active seller listings, and read paid orders.
+      The listing preview shows listing titles, listing IDs, and seller SKUs.
+      An authorized warehouse user can save a listing link to the corresponding
+      warehouse item or shared listing group.
+    </p>
+    <p>
+      To match a paid order to the correct warehouse item and prevent duplicate
+      sales, the integration reads eBay order IDs, order line-item IDs, listing
+      IDs, seller SKUs, quantities, sale dates, and status information. It also
+      reads the item subtotal and the amount charged for shipping. When a
+      warehouse user saves a match, the warehouse records or updates the local
+      sale. The amount charged for shipping is recorded separately from your
+      actual shipping expense. Warehouse users can enter known marketplace
+      fees and shipping expenses in the sales ledger.
+    </p>
+    <p>
+      The paid-order query does not request buyer names, email addresses,
+      shipping addresses, or messages. Saving a listing link or sale updates
+      the warehouse records. The eBay integration uses read-only access.
+    </p>
+
+    <h2>Disconnecting and stored records</h2>
+    <p>
+      You can disconnect eBay in WeOfferValue Warehouse or remove the app’s
+      access in your eBay account settings. When a disconnect through the
+      warehouse succeeds, the service revokes the tokens and removes them
+      from its active database. If revocation cannot be confirmed, the service
+      keeps the encrypted tokens so the disconnect can be retried.
+    </p>
+    <p>
+      Cloudflare’s automatic database recovery history may contain earlier
+      encrypted copies of the tokens for up to 30 days, depending on the
+      Workers plan. Listing links and sales already saved in the warehouse
+      remain in its records after disconnection.
+    </p>
+
+    <h2>Privacy questions and deletion requests</h2>
+    <p>
+      Email <a href="mailto:info@weoffervalue.com">info@weoffervalue.com</a>
+      with privacy questions or to request deletion of data held by this
+      integration. We may ask for enough information to verify your request
+      before acting on it.
+    </p>
+  </main>
+</body>
+</html>
